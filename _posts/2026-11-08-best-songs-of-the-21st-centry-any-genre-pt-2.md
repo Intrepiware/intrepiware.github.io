@@ -2,6 +2,9 @@
 layout: post
 title: Best Songs of the 21st Century, Any Genre (pt 2)
 date: 2026-11-08 13:47 -0600
+categories: [music]
+redirect_from:
+  - /2026/11/08/best-songs-of-the-21st-centry-any-genre-pt-2/
 ---
 
 Inspired by [Rolling Stone's 200 Greatest Rock Songs of the 21st Century (So Far)](https://www.rollingstone.com/music/music-lists/best-rock-songs-of-the-21st-century-1235634033/), I decided to create my own century's best songs list.
@@ -88,3 +91,5 @@ Perhaps this song is a little _too_ on the nose (or rips off a [certain 1980s th
     allow="autoplay"
   ></iframe>
 </div>
+
+#### _The Series Continues: [Best Songs of the 21st Century, Any Genre (pt 3)](/music/2026/11/21/best-songs-of-the-21st-century-any-genre-pt-3/)_

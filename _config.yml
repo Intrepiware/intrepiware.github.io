@@ -106,6 +106,7 @@ plugins:
   - jemoji
   - webrick
   - jekyll-github-metadata
+  - jekyll-redirect-from
 
 # Exclude these files from your production _site
 exclude:

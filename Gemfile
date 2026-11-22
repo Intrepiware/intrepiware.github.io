@@ -13,6 +13,7 @@ group :jekyll_plugins do
   gem "webrick"
   gem "jekyll-github-metadata"
   gem 'jekyll-compose'
+  gem 'jekyll-redirect-from'
 end
 
 gem 'tzinfo-data'
