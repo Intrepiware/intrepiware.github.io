@@ -53,7 +53,7 @@ Whoops, I accidentally stacked two songs with the same meaning on this list toge
 
 This song is thrashy and loud with an irresistible drum part. Fun fact: Trail of Dead used to perform their concerts with _two_ drummers (with separate drum kits) playing simultaneously.
 
-I have a personal connection to this song; it reminds me of a formerly close friend who introduced me to this band and album. Although we never dated, she meant a lot to me and this song makes me think of her.
+I have a personal connection to this song; it reminds me of a formerly close friend who introduced me to this band and album. Although we never dated, she meant a lot to me and this song makes me think of her. I wonder what became of her.
 
 <div class="plyr__video-embed" id="player-13">
   <iframe
