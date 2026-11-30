@@ -28,6 +28,8 @@ url: https://intrepiware.github.io
 # then add in the baseurl here, like this: "/repository-name"
 baseurl: ""
 
+email: "hello@mikedevlin.site"
+
 # Navigation menu
 navigation_links:
   - title: Blog
