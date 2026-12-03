@@ -96,3 +96,5 @@ Stars make their second appearance on this list. This song was a huge hit in Can
     allow="autoplay"
   ></iframe>
 </div>
+
+#### _The Series Continues: [Best Songs of the 21st Century, Any Genre (pt 4)](/music/2026/12/02/best-songs-of-the-21st-century-any-genre-pt-4/)_

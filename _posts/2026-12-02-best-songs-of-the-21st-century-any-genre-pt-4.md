@@ -7,11 +7,13 @@ categories: [music]
 
 Inspired by [Rolling Stone's 200 Greatest Rock Songs of the 21st Century (So Far)](https://www.rollingstone.com/music/music-lists/best-rock-songs-of-the-21st-century-1235634033/), I decided to create my own century's best songs list.
 
+I previously mentioned my musical tasts have a huge blind spot around the 2010s, and this list reflects that. I took all but one of the songs in this list from the early 2000s.
+
 ---
 
 ### No 10: LCD Soundsystem - All My Friends (2007)
 
-A+ songwriting. Opening on a relentless, slightly detuned piano pulse that mirrors the song's inner turmoil, the track finds James Murphy lamenting the conflicting priorities of enjoying youth with friends while building a career. Now joining his friends for one last blowout in his late 30s, he (unsuccessfully) tries to deny his own mid-life crisis and that he has outgrown the scene.
+A+ songwriting. Opening with a relentless, slightly detuned piano pulse that mirrors the song's inner turmoil, the track finds James Murphy lamenting the conflicting priorities of enjoying youth with friends while building a career. Now joining his friends for one last blowout in his late 30s, he (unsuccessfully) tries to deny his own mid-life crisis and that he has outgrown the party scene.
 
 He closes the song nearly screaming a demand to return to his days of youthful magic. "Where are your friends tonight!? If I could see all my friends tonight..."
 
@@ -31,7 +33,7 @@ No song better captures the experience of massive depression. Jenny Lewis gives 
 
 ### No 8: LCD Soundsystem - Someone Great (2007)
 
-Hello again, James. The mystery of this song's meaning adds to its appeal. Nineteen years after its release, I still wonder what it's about (although I suspect it refers to an abortion).
+Hello again, James. The mystery of this song's meaning adds to its appeal. Nineteen years after its release, I still ponder what it's about (although I suspect it refers to an abortion).
 
 James originally wrote the song's electronic instrumentation for the [45:33 Nike running album](https://en.wikipedia.org/wiki/45:33). Even so, it fits as the haunting backdrop to a song that mourns the loss of "someone great."
 
@@ -49,9 +51,9 @@ This song's lyrics are silly: they condemn sleeping. But the catchy drum, bass, 
 
 ### No 6: Vampire Weekend - Hope (2024)
 
-Just shy of eight minutes long, Vampire Weekend delivers an emotionally devastating epic track. Filled with scenes like a phoenix burning but not rising, an embassy's flag trampled on the ground, and facing invincible enemies, the writers remind us that "the good guys" don't always win.
+Vampire Weekend delivers an emotionally devastating epic track clocking just shy of eight minutes. Filled with scenes like a phoenix burning but not rising, an embassy's flag trampled on the ground, and facing invincible enemies, the writers remind us that "the good guys" don't always win.
 
-Ezra and Ariel also flip the title word on its head. After painting a gallery of images of true despair, they inject hope in the refrain: "I hope you let it go."
+Ezra and Ariel also flip the song's title on its head. After painting a gallery of bleak images, each an example of hope lost, they offer a different "hope" in the refrain: "I hope you let it go."
 
 It baffles me that this song flew under the radar. The lyrics and songwriting are phenomenal, and the song released the same year as a disappointing presidential election.
 
