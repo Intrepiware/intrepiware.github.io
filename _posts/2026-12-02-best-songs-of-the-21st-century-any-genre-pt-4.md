@@ -7,7 +7,7 @@ categories: [music]
 
 Inspired by [Rolling Stone's 200 Greatest Rock Songs of the 21st Century (So Far)](https://www.rollingstone.com/music/music-lists/best-rock-songs-of-the-21st-century-1235634033/), I decided to create my own century's best songs list.
 
-I previously mentioned my musical tasts have a huge blind spot around the 2010s, and this list reflects that. I took all but one of the songs in this list from the early 2000s.
+I previously mentioned my musical tastes have a huge blind spot around the 2010s, and this list reflects that. I took all but one of the songs in this list from the early 2000s.
 
 ---
 
